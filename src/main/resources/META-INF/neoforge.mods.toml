@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="tabmod"
+version="1.0.0"
+displayName="TabMod"
+description='''
+Server-side configurable TAB list mod showing TPS, MSPT, player count, and per-player ping.
+'''
+
+[[dependencies.tabmod]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.tabmod]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="SERVER"
